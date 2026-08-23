@@ -10,7 +10,6 @@ mathematician · ai researcher · girona
 
 ### now
 - I'm a vision engineer at ID Vision.
-- Against AI slop, all for AI chop.
 
 ### before
 - UB — UAB — kyotoU — ENS Lyon (math + physics)
@@ -19,11 +18,11 @@ mathematician · ai researcher · girona
 - master thesis — (under construction
 
 ### stack
-`c` · `c++` · `python` · `julia` · `r` · `javascript` — and whatever the problem asks for
+`c` · `c++` · `python` · `julia` · `r` · `javascript` — and more.
 
 ### langs
-es/cat native · en c1 · fr b2 · jp n4 (climbing)
+es/cat native · en c1 · fr b2 · jp n4
 
 ---
 
-ivanrodqui@gmail.com · [linkedin](https://www.linkedin.com/in/ivanrodqui/)
+ivan@ivanrquintana.com · [linkedin](https://www.linkedin.com/in/ivanrodqui/)
