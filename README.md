@@ -1,8 +1,8 @@
-# ivan rodríguez quintana
+# Ivan Rodríguez Quintana
 
-mathematician · ai researcher · girona
+mathematics · computer vision
 
-> Tinc gana.
+> Sometimes physics and philosophy
 
 <img align="right" height="160" src="profile_gif.gif" alt=""/>
 
