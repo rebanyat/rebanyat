@@ -1,6 +1,6 @@
 # Ivan Rodríguez Quintana
 
-Computer vision engineer with a mathematics background.
+ML engineer with a mathematics background, mostly working in computer vision.
 
 - Currently: vision systems for industry, and an MSc thesis (UOC) on how representations compare across vision, language and depth encoders.
 - Before: BSc Mathematics at UB, with exchanges at Kyoto University and ENS Lyon.
