@@ -1,27 +1,23 @@
 # Ivan Rodríguez Quintana
 
-mathematics · computer vision
+Mathematician working in computer vision. Just a cool perspective.
 
-> Sometimes physics and philosophy
+By day I build vision systems that have to work outside the lab. The question I keep coming back to:
+when different networks learn to see, do they end up seeing the same world?
+My MSc thesis (UOC) is about representational convergence across encoders: vision, language, depth.
 
-<img align="right" height="160" src="profile_gif.gif" alt=""/>
+Before that, mathematics at UB, with time at UAB, Kyoto University and ENS Lyon.
+Bachelor thesis on the restricted three-body problem. Still pulled toward physics and the philosophy of mind.
 
----
+### here
+- [**iara-que**](https://github.com/rebanyat/iara-que): an open atlas of real education-to-work paths in Catalonia. SvelteKit, D3, Python ETL. [Live](https://iara-que.vercel.app)
+- **repconv**: calibrated representational-similarity metrics, coming with the thesis
 
-### now
-- I'm a vision engineer at ID Vision.
-
-### before
-- UB — UAB — kyotoU — ENS Lyon (math + physics)
-- bachelor thesis — restricted three-body problem
-- UOC (data + AI)
-- master thesis — (under construction
-
-### stack
-`c` · `c++` · `python` · `julia` · `r` · `javascript` — and more.
+### tools
+`python` · `pytorch` · `c++` · `c` · `julia` · `r` · `typescript`
 
 ### langs
-es/cat native · en c1 · fr b2 · jp n4
+ca/es native · en · fr · jp (learning)
 
 ---
 
